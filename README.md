@@ -1,3 +1,6 @@
+# -MERN-Blog
+MERN Stack Blog Application with Docker, Docker Compose, GitHub Actions CI/CD and Google Cloud Run Deployment.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
