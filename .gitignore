@@ -32,3 +32,6 @@ dist-ssr
 coverage/
 
 state.json
+
+# Docker
+.docker/

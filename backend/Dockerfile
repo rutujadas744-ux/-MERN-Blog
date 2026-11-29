@@ -15,7 +15,7 @@ RUN npm ci
 COPY . .
 
 # Expose backend port
-EXPOSE 5000
+EXPOSE 3001
 
 # Start backend server
 CMD ["npm", "start"]

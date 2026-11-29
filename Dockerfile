@@ -14,6 +14,10 @@ RUN npm ci
 # Copy frontend source code
 COPY . .
 
+# Set frontend API URL during build
+ARG VITE_BACKEND_URL
+ENV VITE_BACKEND_URL=${VITE_BACKEND_URL}
+
 # Build React application
 RUN npm run build
 

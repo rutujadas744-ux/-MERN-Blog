@@ -1,12 +1,13 @@
 import mongoose from 'mongoose'
 
-export function initDatabase() {
-  const DATABASE_URL = process.env.DATABASE_URL
+export async function initDatabase() {
+    const DATABASE_URL = process.env.DATABASE_URL
 
-  mongoose.connection.on('open', () => {
-    console.info('successfully connected to database:')
-  })
-
-  const connection = mongoose.connect(DATABASE_URL)
-  return connection
+    try {
+        await mongoose.connect(DATABASE_URL)
+        console.log('Successfully connected to MongoDB!')
+    } catch (error) {
+        console.error('MongoDB connection failed:', error)
+        throw error
+    }
 }
